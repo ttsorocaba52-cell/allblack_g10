@@ -28,7 +28,8 @@ const TABS = [
 export function MetricsPage() {
   const v = useMediaKit({ cinematicIntro: false, showDataTags: true });
   const headRef = useRef<HTMLElement>(null);
-  const whatsapp = D.contacts.find((c: { label: string }) => c.label === "WHATSAPP");
+  const email = D.contacts.find((c: { label: string }) => c.label === "E-MAIL");
+  const emailHref = email ? `${email.href}?subject=${encodeURIComponent("Parceria com a ALLBLACK G10")}` : undefined;
   const goSection = (id: string) => (e: React.MouseEvent) => v.goTo(id, e, (headRef.current?.offsetHeight ?? 64) + 8);
 
   return (
@@ -75,12 +76,12 @@ export function MetricsPage() {
       <footer className="mx-foot">
         <div className="mx-foot-text">
           <span className="mx-foot-title">SUA MARCA NESSES NÚMEROS<span style={{ color: "var(--color-accent)" }}>.</span></span>
-          <span className="mx-foot-sub">Fale com a equipe ou veja cases, pacotes e formatos no mídia kit completo.</span>
+          <span className="mx-foot-sub">Mande um e-mail para a equipe ou veja cases, pacotes e formatos no mídia kit completo.</span>
         </div>
         <div className="mx-foot-actions">
-          {whatsapp && (
-            <a className="btn btn-primary mx-btn" href={whatsapp.href} target="_blank" rel="noopener">
-              <i className="ph ph-whatsapp-logo" /> FALAR NO WHATSAPP
+          {emailHref && (
+            <a className="btn btn-primary mx-btn" href={emailHref}>
+              <i className="ph ph-envelope-simple" /> FALAR POR E-MAIL
             </a>
           )}
           <Link className="btn btn-secondary mx-btn" href="/">VER MÍDIA KIT COMPLETO <i className="ph ph-arrow-up-right" /></Link>
