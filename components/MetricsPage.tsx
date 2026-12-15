@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useRef } from "react";
 import { DATA } from "@/lib/data";
 import { useMediaKit } from "./useMediaKit";
@@ -35,10 +34,10 @@ export function MetricsPage() {
   return (
     <div ref={v.siteRef} className="site mx" style={{ containerType: "inline-size", background: "var(--color-bg)", color: "var(--color-text)", fontFamily: "var(--font-body)", overflowX: "clip" }}>
       <header ref={headRef} className="mx-head">
-        <Link href="/" className="mx-logo" aria-label="ALLBLACK — mídia kit completo">
+        <div className="mx-logo">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/assets/logo-allblack-g10.png" alt="ALLBLACK" />
-        </Link>
+        </div>
         <nav className="mx-tabs" aria-label="Métricas por rede">
           {TABS.map((t) => (
             <a key={t.id} href={`#${t.id}`} onClick={goSection(t.id)} aria-current={v.active === t.id ? "true" : undefined} className="mx-tab">
@@ -46,7 +45,6 @@ export function MetricsPage() {
             </a>
           ))}
         </nav>
-        <Link href="/" className="mx-kit">Mídia kit completo <i className="ph ph-arrow-up-right" /></Link>
       </header>
 
       <section id="top" data-section="top" className="mx-intro">
@@ -76,7 +74,7 @@ export function MetricsPage() {
       <footer className="mx-foot">
         <div className="mx-foot-text">
           <span className="mx-foot-title">SUA MARCA NESSES NÚMEROS<span style={{ color: "var(--color-accent)" }}>.</span></span>
-          <span className="mx-foot-sub">Mande um e-mail para a equipe ou veja cases, pacotes e formatos no mídia kit completo.</span>
+          <span className="mx-foot-sub">Mande um e-mail para a equipe e fale sobre uma parceria.</span>
         </div>
         <div className="mx-foot-actions">
           {emailHref && (
@@ -84,7 +82,6 @@ export function MetricsPage() {
               <i className="ph ph-envelope-simple" /> FALAR POR E-MAIL
             </a>
           )}
-          <Link className="btn btn-secondary mx-btn" href="/">VER MÍDIA KIT COMPLETO <i className="ph ph-arrow-up-right" /></Link>
         </div>
         <span className="mx-copy">© 2026 ALLBLACK · @ALLBLACK_G10</span>
       </footer>
