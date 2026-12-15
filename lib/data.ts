@@ -51,12 +51,12 @@ export const DATA = {
         { code: 'SHR', v: '4K', l: 'Compartilhamentos / mês', real: false }
       ] }
   ],
-  storyValues: [186, 184, 98, 83, 52],
+  storyValues: [186, 184, 173, 165, 160, 155, 152, 146, 144, 137, 136, 134, 126, 125],
   storyCards: [
-    { v: '392K', l: 'Views em uma única sequência de stories · 30 dias', src: 'INSIGHTS', real: true, wide: true },
+    { v: '392K', l: 'Views em uma única sequência de stories', src: 'INSIGHTS', real: true, wide: true },
     { v: '27M', l: 'Views em stories · 90 dias', src: 'INSIGHTS', real: true },
-    { v: '8,3M', l: 'Views em stories · últimos 30 dias', src: 'INSIGHTS', real: true },
-    { v: '186K', l: 'Story mais visto · 30 dias', src: 'INSIGHTS', real: true },
+    { v: '184K', l: 'Contas alcançadas em uma única sequência de stories', src: 'INSIGHTS', real: true },
+    { v: '186K', l: 'Story mais visto · 90 dias', src: 'INSIGHTS', real: true },
     { v: '1,3 mil', l: 'Respostas em um único story', src: 'INSIGHTS', real: true }
   ],
   storyFrames: [

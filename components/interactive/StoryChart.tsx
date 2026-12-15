@@ -14,7 +14,7 @@ const peak = sv.indexOf(Math.max(...sv));
 const step = 520 / (sv.length - 1);
 const mono = "IBM Plex Mono, ui-monospace, monospace";
 
-/** Gráfico dos stories da sequência mais vista: a linha se desenha ao aparecer e mostra o valor de cada story ao passar o mouse. */
+/** Gráfico dos 14 stories mais vistos: a linha se desenha ao aparecer e mostra o valor de cada story ao passar o mouse. */
 export function StoryChart() {
   const [ref, inView] = useInView<SVGSVGElement>(0.3);
   const [hover, setHover] = useState<number | null>(null);
@@ -29,7 +29,7 @@ export function StoryChart() {
       viewBox="0 0 600 220"
       style={{ width: "100%", display: "block", touchAction: "pan-y" }}
       role="img"
-      aria-label="Gráfico: os 5 stories da sequência mais vista, com pico de 186 mil visualizações"
+      aria-label="Gráfico: os 14 stories mais vistos dos últimos 90 dias, com pico de 186 mil visualizações"
       onPointerLeave={() => setHover(null)}
     >
       {[50, 100, 150].map((val) => (

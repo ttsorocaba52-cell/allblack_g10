@@ -68,10 +68,10 @@ export function Stories({ v }: { v: V }) {
               <div style={{display:"flex",justifyContent:"space-between",flexWrap:"wrap",gap:"8px",fontFamily:"var(--font-mono)",fontSize:"10px",letterSpacing:".14em",color:"var(--color-neutral-500)"}}>
                 <span style={{display:"flex",alignItems:"center",gap:"8px"}}>
                   <span style={{width:"6px",height:"6px",borderRadius:"50%",background:"var(--color-accent)",animation:"ab-pulse 1.6s infinite"}}></span>
-                  TOP 5 STORIES · 30 DIAS
+                  TOP 14 STORIES · 90 DIAS
                 </span>
                 <span>
-                  INSIGHTS OFICIAIS · ÚLTIMOS 30 DIAS
+                  INSIGHTS OFICIAIS · ÚLTIMOS 90 DIAS
                 </span>
               </div>
               <StoryChart />
