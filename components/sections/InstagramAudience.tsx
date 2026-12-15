@@ -48,7 +48,7 @@ export function InstagramAudience({ v }: { v: V }) {
         <div data-reveal="0" style={{marginTop:"10px",padding:"clamp(18px,2.4cqw,28px)",borderRadius:"var(--radius-md)",background:"var(--color-bg)",boxShadow:"var(--shadow-sm)",display:"flex",flexDirection:"column",gap:"6px"}}>
           <div style={{display:"flex",justifyContent:"space-between",flexWrap:"wrap",gap:"8px",fontFamily:"var(--font-mono)",fontSize:"10px",letterSpacing:".14em",color:"var(--color-neutral-500)",marginBottom:"6px"}}>
             <span>
-              REELS MAIS VISTOS · 30 DIAS
+              REELS MAIS VISTOS · 11 NOV – 10 DEZ
             </span>
             <span>
               VIEWS · CURTIDAS

@@ -2,7 +2,7 @@
 
 export const DATA = {
   heroStats: [
-    { v: '106M', l: 'Visualizações no Instagram · 90 dias', src: 'INSIGHTS IG' },
+    { v: '117,6M', l: 'Visualizações no Instagram · 90 dias', src: 'INSIGHTS IG' },
     { v: '1M', l: 'Seguidores no Instagram', src: 'PERFIL IG' },
     { v: '25,1M', l: 'Visualizações no YouTube · 28 dias', src: 'INSIGHTS YT' },
     { v: '80K+', l: 'Média de views por story', src: 'BRIEFING' }
@@ -20,8 +20,8 @@ export const DATA = {
       metrics: [
         { code: 'REACH-90', v: '17,4M', l: 'Contas alcançadas · 90 dias', real: true },
         { code: 'INT-90', v: '6,8M+', l: 'Interações · 90 dias', real: true },
-        { code: 'FOL-90', v: '+24K', l: 'Novos seguidores líquidos · 90 dias', real: true },
-        { code: 'VW-90', v: '106M', l: 'Visualizações · 90 dias', real: true }
+        { code: 'FOL-90', v: '+27,7K', l: 'Novos seguidores líquidos · 90 dias', real: true },
+        { code: 'VW-90', v: '117,6M', l: 'Visualizações · 90 dias', real: true }
       ] },
     { id: 'youtube', n: '02', name: 'YouTube', handle: 'ALLBLACK · canal', icon: 'ph-youtube-logo', featured: true,
       head: { v: '25,1M', l: 'Visualizações · últimos 28 dias', real: true },
@@ -168,12 +168,12 @@ export const DATA = {
   },
   igProfile: [{ v: '1.239', l: 'POSTS', c: 'var(--color-text)' }, { v: '1M', l: 'SEGUIDORES', c: '#F5C400' }, { v: '876', l: 'SEGUINDO', c: 'var(--color-text)' }],
   igKpis: [
-    { p: '90 DIAS', v: '106M', l: 'Visualizações' },
+    { p: '90 DIAS', v: '117,6M', l: 'Visualizações' },
     { p: '90 DIAS', v: '17,4M', l: 'Contas alcançadas' },
     { p: '90 DIAS', v: '6,8M+', l: 'Interações' },
-    { p: '90 DIAS', v: '+24K', l: 'Novos seguidores' },
-    { p: '30 DIAS', v: '30,7M', l: 'Visualizações' },
-    { p: '30 DIAS', v: '2,2M', l: 'Reel mais visto' }
+    { p: '90 DIAS', v: '+27,7K', l: 'Novos seguidores' },
+    { p: '30 DIAS', v: '49,9M', l: 'Visualizações' },
+    { p: '30 DIAS', v: '6,6M', l: 'Reel mais visto' }
   ],
   ig: {
     breakdowns: [
@@ -182,12 +182,12 @@ export const DATA = {
       { title: 'GÊNERO & PAÍSES', rows: [['Homens', '81,5%', 81.5], ['Mulheres', '18,5%', 18.5], ['Brasil', '95,4%', 95.4], ['Portugal', '1,8%', 1.8]], max: 100 }
     ],
     reels: [
-      { t: 'Quando o carro do EX dela abr…', v: '2,2M', n2: 2.2, likes: '118 mil' },
-      { t: 'CAVALINHO???', v: '1,7M', n2: 1.7, likes: '153 mil' },
-      { t: 'civic>>>>>', v: '1,2M', n2: 1.2, likes: '33 mil' },
-      { t: 'VAI FICAR BOM?', v: '1M', n2: 1.0, likes: '22 mil' },
-      { t: 'SEGUE AE @allblack_g10', v: '986K', n2: 0.986, likes: '48 mil' },
-      { t: 'allblack', v: '915K', n2: 0.915, likes: '98 mil' }
+      { t: 'Desculpa…', v: '6,6M', n2: 6.6, likes: '353 mil' },
+      { t: 'ALLBLACK G10!…', v: '2,9M', n2: 2.9, likes: '73 mil' },
+      { t: 'último desejo…', v: '2,9M', n2: 2.9, likes: '76 mil' },
+      { t: 'Ja segue pra mais', v: '900K', n2: 0.9, likes: '28 mil' },
+      { t: 'Acho que deu ruim…', v: '840K', n2: 0.84, likes: '45 mil' },
+      { t: 'Dando nota para nossa primeir…', v: '794K', n2: 0.794, likes: '32 mil' }
     ]
   },
   priceGroups: [

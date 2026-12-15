@@ -32,7 +32,7 @@ const EXPLAIN: Record<string, string> = {
 };
 
 const SUMMARY: Record<string, string> = {
-  instagram: "O canal principal: 1 milhão de seguidores e 106 milhões de visualizações nos últimos 90 dias.",
+  instagram: "O canal principal: 1 milhão de seguidores e 117 milhões de visualizações nos últimos 90 dias.",
   youtube: "Onde o público passa mais tempo: 286 mil horas assistidas em 28 dias, entre vídeos longos e Shorts.",
   tiktok: "Onde a ALLBLACK chega em gente nova: 536 mil pessoas assistiram pela primeira vez em 28 dias.",
   facebook: "Distribuição complementar dos vídeos. Números ilustrativos, aguardando dados oficiais.",
@@ -224,7 +224,7 @@ export function useMediaKit({ cinematicIntro = true, showDataTags = true, hidePr
       return bars(b, (k, n) => (n === top || (gender && k === "Brasil") ? "#F5C400" : "#6b6e73"), b.max === 100 ? 100 : b.max);
     }),
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    igReels: D.ig.reels.map((t: any, i: number) => ({ ...t, n: pad2(i + 1), nc: i === 0 ? "var(--color-accent)" : "var(--color-neutral-600)", w: ((t.n2 / 2.2) * 100).toFixed(0) + "%" })),
+    igReels: D.ig.reels.map((t: any, i: number) => ({ ...t, n: pad2(i + 1), nc: i === 0 ? "var(--color-accent)" : "var(--color-neutral-600)", w: ((t.n2 / D.ig.reels[0].n2) * 100).toFixed(0) + "%" })),
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     ttBreakdowns: D.tt.breakdowns.map((b: any) => bars(b, (_k, _n, j) => (j === 0 ? "#F5C400" : "#6b6e73"))),
     igProfile: D.igProfile, igKpis: D.igKpis,
