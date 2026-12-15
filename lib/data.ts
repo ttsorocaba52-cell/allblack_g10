@@ -51,16 +51,17 @@ export const DATA = {
         { code: 'SHR', v: '4K', l: 'Compartilhamentos / mês', real: false }
       ] }
   ],
-  storyValues: [173, 165, 160, 155, 152, 146, 144, 137, 136, 134, 126, 125, 124, 116],
+  storyValues: [186, 184, 98, 83, 52],
   storyCards: [
+    { v: '392K', l: 'Views em uma única sequência de stories · 30 dias', src: 'INSIGHTS', real: true, wide: true },
     { v: '27M', l: 'Views em stories · 90 dias', src: 'INSIGHTS', real: true },
     { v: '8,3M', l: 'Views em stories · últimos 30 dias', src: 'INSIGHTS', real: true },
-    { v: '173K', l: 'Story mais visto · 30 dias', src: 'INSIGHTS', real: true },
+    { v: '186K', l: 'Story mais visto · 30 dias', src: 'INSIGHTS', real: true },
     { v: '1,3 mil', l: 'Respostas em um único story', src: 'INSIGHTS', real: true }
   ],
   storyFrames: [
-    { id: 'story-1', bg: 'url(/assets/story-1-web.jpg)', pos: '40% 40%', label: 'FRAME 01 · ABERTURA', stat: '173K', statL: 'VIEWS · TOP 01', on: 1 },
-    { id: 'story-2', bg: 'url(/assets/story-2-web.jpg)', pos: '35% 60%', label: 'FRAME 02 · PRODUTO', stat: '165K', statL: 'VIEWS · TOP 02', on: 2 },
+    { id: 'story-1', bg: 'url(/assets/story-1-web.jpg)', pos: '40% 40%', label: 'FRAME 01 · ABERTURA', stat: '186K', statL: 'VIEWS · TOP 01', on: 1 },
+    { id: 'story-2', bg: 'url(/assets/story-2-web.jpg)', pos: '35% 60%', label: 'FRAME 02 · PRODUTO', stat: '184K', statL: 'VIEWS · TOP 02', on: 2 },
     { id: 'story-3', bg: 'url(/assets/story-3-web.jpg)', pos: '50% 45%', label: 'FRAME 03 · CTA', stat: '1,3 mil', statL: 'RESPOSTAS EM 1 STORY', on: 3 }
   ],
   storyWhy: [

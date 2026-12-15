@@ -14,7 +14,7 @@ const peak = sv.indexOf(Math.max(...sv));
 const step = 520 / (sv.length - 1);
 const mono = "IBM Plex Mono, ui-monospace, monospace";
 
-/** Gráfico dos 14 stories mais vistos: a linha se desenha ao aparecer e mostra o valor de cada story ao passar o mouse. */
+/** Gráfico dos stories da sequência mais vista: a linha se desenha ao aparecer e mostra o valor de cada story ao passar o mouse. */
 export function StoryChart() {
   const [ref, inView] = useInView<SVGSVGElement>(0.3);
   const [hover, setHover] = useState<number | null>(null);
@@ -29,7 +29,7 @@ export function StoryChart() {
       viewBox="0 0 600 220"
       style={{ width: "100%", display: "block", touchAction: "pan-y" }}
       role="img"
-      aria-label="Gráfico: média acima de 80 mil, pico próximo de 180 mil visualizações"
+      aria-label="Gráfico: os 5 stories da sequência mais vista, com pico de 186 mil visualizações"
       onPointerLeave={() => setHover(null)}
     >
       {[50, 100, 150].map((val) => (
@@ -39,8 +39,6 @@ export function StoryChart() {
         </g>
       ))}
       <path d={area} fill="rgba(245,196,0,.10)" style={{ opacity: inView ? 1 : 0, transition: "opacity 1s ease .8s" }} />
-      <line x1="20" x2="580" y1="128" y2="128" stroke="#F2F0EB" strokeWidth="1" strokeDasharray="4 4" opacity=".6" />
-      <text x="24" y="120" fill="#F2F0EB" fontFamily={mono} fontSize="10">MÉDIA 80K+</text>
       <path
         d={line} pathLength={1} fill="none" stroke="#F5C400" strokeWidth="2" strokeLinejoin="round"
         strokeDasharray="1" strokeDashoffset={inView ? 0 : 1}

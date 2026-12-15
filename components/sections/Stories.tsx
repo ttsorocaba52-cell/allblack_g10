@@ -68,10 +68,10 @@ export function Stories({ v }: { v: V }) {
               <div style={{display:"flex",justifyContent:"space-between",flexWrap:"wrap",gap:"8px",fontFamily:"var(--font-mono)",fontSize:"10px",letterSpacing:".14em",color:"var(--color-neutral-500)"}}>
                 <span style={{display:"flex",alignItems:"center",gap:"8px"}}>
                   <span style={{width:"6px",height:"6px",borderRadius:"50%",background:"var(--color-accent)",animation:"ab-pulse 1.6s infinite"}}></span>
-                  TOP 14 STORIES · 30 DIAS
+                  TOP 5 STORIES · 30 DIAS
                 </span>
                 <span>
-                  INSIGHTS OFICIAIS · 29 SET – 28 OUT
+                  INSIGHTS OFICIAIS · ÚLTIMOS 30 DIAS
                 </span>
               </div>
               <StoryChart />
@@ -79,7 +79,7 @@ export function Stories({ v }: { v: V }) {
             <div style={{display:"grid",gridTemplateColumns:"repeat(2,minmax(0,1fr))",gap:"10px"}}>
               {v.storyCards.map((c: any, _i7: number) => (
                 <Fragment key={_i7}>
-                  <div className="card hover-ring" data-reveal="200" style={{padding:"16px",gap:"8px",background:"var(--color-surface)",boxShadow:"var(--shadow-sm)",transition:"box-shadow .25s"}}>
+                  <div className="card hover-ring" data-reveal="200" style={{gridColumn:c.wide?"1 / -1":undefined,padding:"16px",gap:"8px",background:"var(--color-surface)",boxShadow:"var(--shadow-sm)",transition:"box-shadow .25s"}}>
                     <span style={{fontFamily:"var(--font-mono)",fontSize:"9px",letterSpacing:".14em",color:c.srcColor}}>
                       {c.src}
                     </span>
